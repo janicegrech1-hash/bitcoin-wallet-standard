@@ -1,5 +1,6 @@
 # MetaMask Bitcoin Wallet Standard
 
+
 This TypeScript module is maintained in the style of the MetaMask team.
 
 ## Installation
